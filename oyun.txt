@@ -1,0 +1,35 @@
+print("merhaba hoş geldiniz")
+name = input("lütfen isminizi giriniz:")
+print("merhaba", name)
+print("hoş geldiniz", name)
+uyarı = "bu oyun anaya babaya sövme hazm edemeyenler girmesin"
+print(uyarı)
+oyuna_basla = input("oyuna baslamak istiyormusun (evet/hayir): ")
+
+if (oyuna_basla == "evet"):
+    print("oyuna hoş geldiniz Adem Mert sunar", name)
+    print("ilk sorunuz geliyor") 
+    soru1 = input("Hakime pokime şokimeyi tanıyormusunuz (evet/hayır):")
+    if soru1 == "evet":
+        print("doğru cevap helal olsun")
+    else:
+        if soru1 == "hayır":
+         print("hakime musabın bannesi dir artık tanımış oldun")
+    print("ikinci sorunuz geliyor") 
+    soru2 = input("musabı severmisiniz (evet/hayır):")
+    if soru2 == "evet":
+        print("evet musabı sevmek lazım")
+    else:
+        if soru2 == "hayır":
+            print("neden musabı sevmiyorsun")
+            nedeni = input("sebebini yazarmısnız:")
+ 
+            print("nedenini anladım", nedeni)
+        soru3 = input("son sorunuz geliyor ")
+        soru3 = input("demirci memet ne iş yapar:")
+        if soru3 == "demirci":
+            print("doğru cevap helal olsun")
+        else:
+            print("yanlış cevap doğru cevap demirci")
+print("ilk oyunu oynadığınız için teşekkürler oyun için eklentiler söylebilirsiniz instagramda https://www.instagram.com/ademmert.sancar/")
+print("hoşçakalın", name) 
